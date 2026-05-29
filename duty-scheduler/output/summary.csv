@@ -1,0 +1,5 @@
+﻿person,total_shifts,weekend_shifts,holiday_shifts,weight
+张三,8,2,1,1.0
+李四,7,3,0,1.0
+王五,7,1,0,1.0
+赵六,8,2,0,1.5

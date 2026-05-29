@@ -1,0 +1,29 @@
+# Copy to config.yaml and edit for your team.
+
+seed: 42
+
+team:
+  - name: 张三
+    weight: 1
+    unavailable: []
+  - name: 李四
+    weight: 1
+    unavailable: ["2026-06-19"]
+  - name: 王五
+    weight: 1
+    unavailable: []
+  - name: 赵六
+    weight: 1.5   # 权重越大，同样次数下“负载”越低，会多排一些班
+
+schedule:
+  start: "2026-06-01"
+  end: "2026-06-30"
+
+rules:
+  max_consecutive: 2              # 最多连续值班天数
+  max_per_person_per_month: 8     # 每人每月上限（可删此行表示不限制）
+  balance: true                   # 尽量均衡
+  slots_per_day: 1                # 每天班次数（1=全天一人）
+
+holidays:
+  - "2026-06-19"   # 端午节假期，仅用于统计 is_holiday 列
